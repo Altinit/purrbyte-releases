@@ -1,0 +1,15 @@
+{
+  "version": "0.1.13",
+  "notes": "Cleaned up and reorganized the tray menu for better usability.",
+  "pub_date": "2026-07-20T11:41:50.255Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDlMRWo5eVlvdUNhTTR2MFpJcGR0Uy9Bei9oZHczdnVrN1A5ekl6S2lxaDV1cGRjTFoyTHFkbWhBM0NURzRmNzlaV3NMdTBmRmIwK1drYmZIeEF3cVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NTQ3MjkwCWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpKeUVPTWNpUThmOU9ncGNCSDNmUWt1MUhaTGc0QkVkN0ZVTVdjTDBmZmhVT3dLeXlIdnVnbndWTkl2ZjBTdWtJa3ZUSUF0OWNiZ0tZS29hbzRiNllEUT09Cg==",
+      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.13/Purrbyte.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDlMRWo5eVlvdUNhTTR2MFpJcGR0Uy9Bei9oZHczdnVrN1A5ekl6S2lxaDV1cGRjTFoyTHFkbWhBM0NURzRmNzlaV3NMdTBmRmIwK1drYmZIeEF3cVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NTQ3MjkwCWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpKeUVPTWNpUThmOU9ncGNCSDNmUWt1MUhaTGc0QkVkN0ZVTVdjTDBmZmhVT3dLeXlIdnVnbndWTkl2ZjBTdWtJa3ZUSUF0OWNiZ0tZS29hbzRiNllEUT09Cg==",
+      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.13/Purrbyte.app.tar.gz"
+    }
+  }
+}
