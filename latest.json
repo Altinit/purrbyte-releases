@@ -1,15 +1,15 @@
 {
   "version": "0.1.18",
   "notes": "Added English translations for tray menu and pattern editor.",
-  "pub_date": "2026-07-22T07:21:48.684Z",
+  "pub_date": "2026-07-22T07:42:27.358Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDFxRndTREJab0JoSFRBY0pYY0JESW92RC9rV3V4NzV5a252T1VQdDgrVWtPa0ROS1VsTlplT2Z4Y21WTHo0SXhRVldsKzhjM28wT3VIYnNNeFBpVUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzA0ODU3CWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpXTlVSSWNKcGFuTjA4S3FLY0w4QWZZWUhNY2VWRnpLRUZtcGdsRVhUMWk5cEVtYTN2N1UzRDdqMVgvQlBkaDdHSS8remNjWXBCbEVjb0oxeVBWajlCdz09Cg==",
-      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.18/Purrbyte.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDVNenBNeWhSbm53NGI4US9UUVJzNmtxRU5Rc0xWVHV6dWVDU1FDRmtaSnQ5M0RTejdGSDdSV1IycUJLSCtQbW1YclByQ05UTUtnZlVQUmoxRmFRdUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzA1NTc1CWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negp3ZDlGZzVaSFJtWGhhUkZjcGpHS3pyaFltYWpwbkN6ZnZreHVzWlhOT0E0cTNWbXNqVnlrSFZtWmdsNmxPVUxVak9jeW5NdGU1c2lLeEw3UlIwQTlBdz09Cg==",
+      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.19/Purrbyte.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDFxRndTREJab0JoSFRBY0pYY0JESW92RC9rV3V4NzV5a252T1VQdDgrVWtPa0ROS1VsTlplT2Z4Y21WTHo0SXhRVldsKzhjM28wT3VIYnNNeFBpVUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzA0ODU3CWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpXTlVSSWNKcGFuTjA4S3FLY0w4QWZZWUhNY2VWRnpLRUZtcGdsRVhUMWk5cEVtYTN2N1UzRDdqMVgvQlBkaDdHSS8remNjWXBCbEVjb0oxeVBWajlCdz09Cg==",
-      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.18/Purrbyte.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDVNenBNeWhSbm53NGI4US9UUVJzNmtxRU5Rc0xWVHV6dWVDU1FDRmtaSnQ5M0RTejdGSDdSV1IycUJLSCtQbW1YclByQ05UTUtnZlVQUmoxRmFRdUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzA1NTc1CWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negp3ZDlGZzVaSFJtWGhhUkZjcGpHS3pyaFltYWpwbkN6ZnZreHVzWlhOT0E0cTNWbXNqVnlrSFZtWmdsNmxPVUxVak9jeW5NdGU1c2lLeEw3UlIwQTlBdz09Cg==",
+      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.19/Purrbyte.app.tar.gz"
     }
   }
 }
