@@ -1,15 +1,15 @@
 {
   "version": "0.1.20",
   "notes": "Localize updater messages.",
-  "pub_date": "2026-07-22T09:42:27.964Z",
+  "pub_date": "2026-07-22T09:47:33.311Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDFYNmUxZ2NLOXNUVmkwenlqRmVsRzM4TzdHQjZXTDFrdW9rRll1R2dWcnJJditxMHRxR3FWNGpueGhOTTMwWGpGYmJjTFA0cEg4RDlSNTNuWkd0b3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzExNjc1CWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpkUnRuTGVtZ2ZEbitsd2ZyeThySW9HRXYvU1pGT2R2SklLMWFvd3NBSFVzOE9oQmUyZmMyNkZwNFcrUFo2R1NQSVlpMnlrZDBIUmlpdkozZkJXLy9EZz09Cg==",
-      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.20/Purrbyte.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RHdPVFd1VlJycWQwczdXUit3dXVmZ1pYQW8vc0pmUnhiMjd3NklUMlg1RXd0c3RPYzVycERLeWZDUDNmM0dSWnlkeEZnUkh3WTRCaVErM01NWGNNbWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzEzNjUzCWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpyU29aMzFqUGdsVnNDZG9mcytLcUNodWNTZTZ0TTZtZS9Icm9Lem51YzFUc2xaOTk2UnQzc3RNSlNVbXljMXR5OFo4bjZDOUdtT2p0OUNqQnVGU3BBZz09Cg==",
+      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.21/Purrbyte.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RDFYNmUxZ2NLOXNUVmkwenlqRmVsRzM4TzdHQjZXTDFrdW9rRll1R2dWcnJJditxMHRxR3FWNGpueGhOTTMwWGpGYmJjTFA0cEg4RDlSNTNuWkd0b3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzExNjc1CWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpkUnRuTGVtZ2ZEbitsd2ZyeThySW9HRXYvU1pGT2R2SklLMWFvd3NBSFVzOE9oQmUyZmMyNkZwNFcrUFo2R1NQSVlpMnlrZDBIUmlpdkozZkJXLy9EZz09Cg==",
-      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.20/Purrbyte.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzkrUTNqTTE2RHdPVFd1VlJycWQwczdXUit3dXVmZ1pYQW8vc0pmUnhiMjd3NklUMlg1RXd0c3RPYzVycERLeWZDUDNmM0dSWnlkeEZnUkh3WTRCaVErM01NWGNNbWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NzEzNjUzCWZpbGU6UHVycmJ5dGUuYXBwLnRhci5negpyU29aMzFqUGdsVnNDZG9mcytLcUNodWNTZTZ0TTZtZS9Icm9Lem51YzFUc2xaOTk2UnQzc3RNSlNVbXljMXR5OFo4bjZDOUdtT2p0OUNqQnVGU3BBZz09Cg==",
+      "url": "https://github.com/Altinit/purrbyte-releases/releases/download/v0.1.21/Purrbyte.app.tar.gz"
     }
   }
 }
